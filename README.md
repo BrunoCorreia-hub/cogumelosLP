@@ -7,12 +7,11 @@ Uma landing page moderna e responsiva desenvolvida para apresentar informações
 ## 📸 Preview
 
 
-```md
 <p align="center">
   <img src="./img/imgLayout/cogumelo.png" width="200" />
   <img src="./img/imgLayout/cogumeloverde.png" width="200" />
 </p>
-```
+
 
 ---
 
