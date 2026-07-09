@@ -6,11 +6,12 @@ Uma landing page moderna e responsiva desenvolvida para apresentar informações
 
 ## 📸 Preview
 
-> Adicione aqui uma imagem ou GIF do projeto.
 
 ```md
-![Preview do projeto](./img/imgLayout/cogumelo.png)
-![Preview do projeto](./img/imgLayout/cogumeloverde.png)
+<p align="center">
+  <img src="./img/imgLayout/cogumelo.png" width="200" />
+  <img src="./img/imgLayout/cogumeloverde.png" width="200" />
+</p>
 ```
 
 ---
