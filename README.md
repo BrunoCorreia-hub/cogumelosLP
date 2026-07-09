@@ -8,8 +8,8 @@ Uma landing page moderna e responsiva desenvolvida para apresentar informações
 
 
 <p align="center">
-  <img src="./img/imgLayout/cogumelo.png" width="200" />
-  <img src="./img/imgLayout/cogumeloverde.png" width="200" />
+  <img src="./img/imgLayout/cogumelos.png" width="200" />
+  <img src="./img/imgLayout/cogumelos1.png" width="200" />
 </p>
 
 
